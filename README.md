@@ -40,4 +40,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 npx create-next-app@latest inventario-frontend
 cd inventario-frontend
 npm install axios
+
+npm run dev
 ```
